@@ -1,0 +1,53 @@
+/* ============================================================
+   DESIGN TOKENS — Traffic Ops Console
+   Single source of truth for color, type, spacing, radius.
+   ============================================================ */
+
+:root {
+  /* Color — surfaces */
+  --bg-base: #14171c;
+  --bg-panel: #1c2129;
+  --bg-panel-raised: #232933;
+  --border-hairline: #2a303b;
+
+  /* Color — text */
+  --text-primary: #e8eaed;
+  --text-muted: #8b93a1;
+  --text-faint: #565e6c;
+
+  /* Color — accents (use sparingly, one at a time) */
+  --accent-amber: #f2a93b;
+  --accent-amber-dim: #7a5a24;
+  --accent-red: #e5484d;
+  --accent-green: #3dd68c;
+  --accent-blue: #4d9de5;
+
+  /* Vehicle-type chart colors */
+  --vt-car: #4d9de5;
+  --vt-motorcycle: #f2a93b;
+  --vt-truck: #e5484d;
+  --vt-bus: #3dd68c;
+  --vt-bicycle: #b985e8;
+  --vt-person: #8b93a1;
+
+  /* Typography */
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* Radius — small and consistent, this is a technical console not a soft app */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+
+  /* Shadows */
+  --shadow-panel: 0 1px 0 rgba(255, 255, 255, 0.03) inset,
+    0 4px 12px rgba(0, 0, 0, 0.35);
+}
